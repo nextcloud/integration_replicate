@@ -3,6 +3,7 @@
     "Bad credentials" : "Foute inloggegevens",
     "Small" : "Klein",
     "Medium" : "Gemiddeld",
-    "Large" : "Groot"
+    "Large" : "Groot",
+    "Image generation" : "Image generation"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
