@@ -1,8 +1,8 @@
 { "translations": {
     "Bad HTTP method" : "Felaktig HTTP-metod",
     "Bad credentials" : "Ogiltiga inloggningsuppgifter",
-    "Replicate's Whisper Speech-To-Text" : "Replicates Whisper för tal-till-text",
-    "Replicate's stable diffusion Text-To-Image" : "Replicates Stable Diffusion för text-till-bild",
+    "Replicate's Whisper Speech-To-Text" : "Whisper för tal till text från Replicate",
+    "Replicate's stable diffusion Text-To-Image" : "Stable Diffusion för text till bild från Replicate",
     "Cannot generate more then 12 images" : "Det går inte att generera fler än 12 bilder",
     "Cannot generate less then 1 image" : "Det går inte att generera färre än 1 bild",
     "Replicate integration" : "Replicate-integrering",
@@ -15,8 +15,8 @@
     "Large" : "Stor",
     "Extra parameters are model-specific. For example: {\"width\":1920,\"height\":1080}" : "Ytterligare parametrar är modellspecifika. Exempel: {\"width\":1920,\"height\":1080}",
     "Extra parameters are model-specific. For example: {\"max_new_tokens\":128,\"temperature\":0.7}" : "Ytterligare parametrar är modellspecifika. Exempel: {\"max_new_tokens\":128,\"temperature\":0.7}",
-    "Replicate admin options saved" : "Administratörsalternativen för Replicate har sparats",
-    "Failed to save Replicate admin options" : "Det gick inte att spara administratörsalternativen för Replicate",
+    "Replicate admin options saved" : "Administratörsinställningarna för Replicate har sparats",
+    "Failed to save Replicate admin options" : "Det gick inte att spara administratörsinställningarna för Replicate",
     "Replicate API token" : "API-token för Replicate",
     "Your API token" : "Din API-token",
     "You can create a free API token on https://replicate.com" : "Du kan skapa en kostnadsfri API-token på https://replicate.com",
@@ -31,7 +31,7 @@
     "For example: 'stability-ai/stable-diffusion'" : "Exempel: 'stability-ai/stable-diffusion'",
     "Image generation model version" : "Modellversion för bildgenerering",
     "For example: 'ac732df83cea7fff18b8472768c88ad041fa750ff7682a21affe81863cbe77e4'" : "Exempel: 'ac732df83cea7fff18b8472768c88ad041fa750ff7682a21affe81863cbe77e4'",
-    "Speech-to-text" : "Tal-till-text",
+    "Speech-to-text" : "Tal till text",
     "Whisper model size" : "Storlek på Whisper-modellen",
     "Larger model size gives better results but uses more credit" : "En större modell ger bättre resultat men förbrukar mer kredit"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
