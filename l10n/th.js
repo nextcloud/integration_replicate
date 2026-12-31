@@ -2,7 +2,7 @@ OC.L10N.register(
     "integration_replicate",
     {
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Replicate's Whisper Speech-To-Text" : "การแปลงเสียงพูดเป็นข้อความด้วย Whisper ของ Replicate",
     "Replicate's stable diffusion Text-To-Image" : "การสร้างรูปภาพจากข้อความด้วย Stable Diffusion ของ Replicate",
     "Cannot generate more then 12 images" : "ไม่สามารถสร้างรูปภาพเกิน 12 รูปได้",

@@ -13,7 +13,7 @@ OC.L10N.register(
     "Tiny" : "Minimal",
     "Base" : "Bas",
     "Small" : "Liten",
-    "Medium" : "Medelstor",
+    "Medium" : "Medel",
     "Large" : "Stor",
     "Extra parameters are model-specific. For example: {\"width\":1920,\"height\":1080}" : "Ytterligare parametrar är modellspecifika. Exempel: {\"width\":1920,\"height\":1080}",
     "Extra parameters are model-specific. For example: {\"max_new_tokens\":128,\"temperature\":0.7}" : "Ytterligare parametrar är modellspecifika. Exempel: {\"max_new_tokens\":128,\"temperature\":0.7}",
@@ -35,6 +35,6 @@ OC.L10N.register(
     "For example: 'ac732df83cea7fff18b8472768c88ad041fa750ff7682a21affe81863cbe77e4'" : "Exempel: 'ac732df83cea7fff18b8472768c88ad041fa750ff7682a21affe81863cbe77e4'",
     "Speech-to-text" : "Tal till text",
     "Whisper model size" : "Storlek på Whisper-modellen",
-    "Larger model size gives better results but uses more credit" : "En större modell ger bättre resultat men förbrukar mer kredit"
+    "Larger model size gives better results but uses more credit" : "En större modell ger bättre resultat men förbrukar mer av krediten"
 },
 "nplurals=2; plural=(n != 1);");
